@@ -11,22 +11,12 @@ export default defineConfig([
     clean: true,
     outDir: 'dist',
   },
-  // Minified build with terser
+  // Minified build (using esbuild's built-in minifier - faster, no extra dependency)
   {
     entry: ['src/index.ts'],
     format: ['esm', 'cjs'],
     dts: false,
-    minify: 'terser',
-    terserOptions: {
-      compress: {
-        drop_console: false,
-        drop_debugger: true,
-        pure_funcs: ['console.debug'],
-      },
-      format: {
-        comments: false,
-      },
-    },
+    minify: true,
     splitting: false,
     sourcemap: false,
     outDir: 'dist',

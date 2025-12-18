@@ -29,18 +29,17 @@
     "javascript",
     "typescript"
   ],
-  "author": "infyways <info@infyways.com>",
+  "author": "infyways <abhilash@infyways.com>",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/YOUR_USERNAME/disable-right-click.git"
+    "url": "https://github.com/abhilashsahoo/disable-right-click.git"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/disable-right-click#readme",
+  "homepage": "https://github.com/abhilashsahoo/disable-right-click#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/disable-right-click/issues"
+    "url": "https://github.com/abhilashsahoo/disable-right-click/issues"
   },
   "devDependencies": {
-    "terser": "^5.44.1",
     "tsup": "^8.5.1",
     "typescript": "^5.9.3"
   }

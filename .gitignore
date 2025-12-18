@@ -71,6 +71,15 @@ temp/
 .yarn/build-state.yml
 .yarn/install-state.gz
 
+# Documentation (internal/maintainer only)
+PUBLISHING.md
+*_REPORT.md
+*_RESULTS.md
+*_ASSESSMENT.md
+FIXES*.md
+QA*.md
+TEST*.md
+
 # Misc
 *.bak
 *.backup
