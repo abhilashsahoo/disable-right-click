@@ -1,0 +1,47 @@
+{
+  "name": "disable-right-click",
+  "version": "1.0.0",
+  "description": "Lightweight, zero-dependency JavaScript library to disable the browser right-click (context menu) globally or on specific elements",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "right-click",
+    "context-menu",
+    "disable",
+    "block",
+    "protection",
+    "browser",
+    "javascript",
+    "typescript"
+  ],
+  "author": "infyways <info@infyways.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/disable-right-click.git"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/disable-right-click#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/disable-right-click/issues"
+  },
+  "devDependencies": {
+    "terser": "^5.44.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
