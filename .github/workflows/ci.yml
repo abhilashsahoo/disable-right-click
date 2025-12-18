@@ -44,3 +44,4 @@ jobs:
         echo "Build sizes:"
         ls -lh dist/*.{js,mjs} | awk '{print $5, $9}'
 
+

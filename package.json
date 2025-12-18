@@ -1,6 +1,6 @@
 {
   "name": "disable-right-click",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight, zero-dependency JavaScript library to disable the browser right-click (context menu) globally or on specific elements",
   "main": "dist/index.js",
   "module": "dist/index.mjs",

@@ -13,7 +13,7 @@ Thank you for your interest in contributing to `disable-right-click`! This docum
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/YOUR_USERNAME/disable-right-click/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/abhilashsahoo/disable-right-click/issues)
 2. If not, create a new issue using the bug report template
 3. Provide as much detail as possible:
    - Steps to reproduce
@@ -53,7 +53,7 @@ Thank you for your interest in contributing to `disable-right-click`! This docum
 
 1. Fork and clone the repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/disable-right-click.git
+git clone https://github.com/abhilashsahoo/disable-right-click.git
 cd disable-right-click
 ```
 
@@ -160,4 +160,5 @@ Use clear, descriptive commit messages:
 By contributing, you agree that your contributions will be licensed under the MIT License.
 
 Thank you for contributing! 🎉
+
 

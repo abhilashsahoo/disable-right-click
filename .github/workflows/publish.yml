@@ -41,17 +41,18 @@ jobs:
     - name: Check package contents
       run: npm pack --dry-run
 
+    - name: Configure npm for publishing
+      run: |
+        echo "//registry.npmjs.org/:_authToken=${{ secrets.NPM_TOKEN }}" > .npmrc
+        npm config set //registry.npmjs.org/:_authToken ${{ secrets.NPM_TOKEN }}
+
     - name: Publish to npm
-      run: npm publish
-      env:
-        NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      run: npm publish --access public
       # Only publish if version in package.json matches release tag
       if: github.event_name == 'release'
 
     - name: Publish to npm (manual)
-      run: npm publish
-      env:
-        NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      run: npm publish --access public
       # For manual workflow dispatch
       if: github.event_name == 'workflow_dispatch'
 

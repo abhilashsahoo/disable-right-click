@@ -53,8 +53,11 @@ jobs:
         test -f dist/index.d.ts || exit 1
         echo "✅ All build files present"
 
+    - name: Configure npm for publishing
+      run: |
+        echo "//registry.npmjs.org/:_authToken=${{ secrets.NPM_TOKEN }}" > .npmrc
+        npm config set //registry.npmjs.org/:_authToken ${{ secrets.NPM_TOKEN }}
+
     - name: Publish to npm
-      run: npm publish
-      env:
-        NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+      run: npm publish --access public
 

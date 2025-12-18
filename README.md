@@ -1172,21 +1172,6 @@ The library is built with TypeScript and uses `tsup` for bundling. Source code i
 
 ---
 
-## 📤 Publishing to npm
-
-```bash
-npm login
-npm publish
-```
-
-If the name is taken:
-
-```bash
-npm publish --access public
-```
-
----
-
 ## 🪪 License
 
 MIT License - see [LICENSE](LICENSE) file for details.
