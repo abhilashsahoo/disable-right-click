@@ -86,3 +86,5 @@ TEST*.md
 *.old
 *.orig
 
+NPM_PUBLISH_STEPS.md
+SETUP_AUTO_PUBLISH.md

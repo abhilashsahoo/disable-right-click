@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/disable-right-click.svg)](https://www.npmjs.com/package/disable-right-click)
 [![npm downloads](https://img.shields.io/npm/dm/disable-right-click.svg)](https://www.npmjs.com/package/disable-right-click)
-[![GitHub stars](https://img.shields.io/github/stars/YOUR_USERNAME/disable-right-click.svg)](https://github.com/YOUR_USERNAME/disable-right-click)
+[![GitHub stars](https://img.shields.io/github/stars/abhilashsahoo/disable-right-click.svg)](https://github.com/abhilashsahoo/disable-right-click)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Comprehensive, modular JavaScript library for content protection. Disable right-click, keyboard shortcuts, text selection, drag-drop, developer tools, print, clipboard operations, and more. Fully modular - use only what you need.
@@ -1220,11 +1220,11 @@ For more details, see [CONTRIBUTING.md](CONTRIBUTING.md).
 ## ⭐ Support
 
 If you find this package useful, please:
-- ⭐ Star it on [GitHub](https://github.com/YOUR_USERNAME/disable-right-click)
+- ⭐ Star it on [GitHub](https://github.com/abhilashsahoo/disable-right-click)
 - 📦 Use it in your projects
-- 🐛 Report bugs via [Issues](https://github.com/YOUR_USERNAME/disable-right-click/issues)
-- 💡 Suggest features via [Issues](https://github.com/YOUR_USERNAME/disable-right-click/issues)
-- 🤝 Contribute via [Pull Requests](https://github.com/YOUR_USERNAME/disable-right-click/pulls)
+- 🐛 Report bugs via [Issues](https://github.com/abhilashsahoo/disable-right-click/issues)
+- 💡 Suggest features via [Issues](https://github.com/abhilashsahoo/disable-right-click/issues)
+- 🤝 Contribute via [Pull Requests](https://github.com/abhilashsahoo/disable-right-click/pulls)
 
 ---
 
